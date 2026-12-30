@@ -2,7 +2,7 @@
 
 iPhoneで実際に動くUIを比べ、自分がどんな場面で何を好むのかを見つけるプロジェクトです。判断の根拠をPersonal Design Systemに残し、CodexやClaude Codeで再利用できるUI Design Agent Skillに育てます。
 
-**フェーズ2の設計レビュー中です。** [Design Taste Lab の3画面と初回比較案](docs/taste-lab.md)に、試し方と確認項目をまとめました。画面図は静的な設計案です。アプリ、実行可能なSkill、プレビューはまだありません。
+**Design Taste Lab の操作版を試作しました。** [アプリのソース](apps/design-taste-lab/)と[比較の手順](docs/taste-lab.md)を確認できます。実際に押して試すには本人用のプレビューを開きます。GitHub上のSVGは説明用の静止画です。
 
 ## 目的別の入口
 
