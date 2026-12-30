@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="390" height="780" viewBox="0 0 390 780" lang="ja" font-family="Inter, Arial, Hiragino Sans, Noto Sans CJK JP, sans-serif">
+<title>回答画面の設計案</title>
+<rect x="0.5" y="0.5" width="389" height="779" rx="27" fill="#F7F8F6" stroke="#D9DFE3"/>
+<circle cx="33" cy="40" r="9" fill="#214BC5"/>
+<path d="M47 31h8a9 9 0 0 1 0 18h-8z" fill="#15263A"/>
+<text x="73" y="46" font-size="19" font-weight="700" fill="#15263A" text-anchor="start">Taste Lab</text>
+<text x="366" y="45" font-size="14" font-weight="700" fill="#526477" text-anchor="end">中断</text>
+<path d="M24 70H366" stroke="#D9DFE3"/>
+<text x="24" y="106" font-size="14" font-weight="700" fill="#126047" text-anchor="start">1 / 2　単発</text>
+<rect x="288" y="97" width="36" height="5" rx="2.5" fill="#126047" stroke="none"/>
+<rect x="330" y="97" width="36" height="5" rx="2.5" fill="#D9E3DD" stroke="none"/>
+<text x="24" y="151" font-size="25" font-weight="700" fill="#15263A" text-anchor="start">また使いたいのは？</text>
+<text x="24" y="181" font-size="15" font-weight="400" fill="#526477" text-anchor="start">迷ったら、あとで試し直せます。</text>
+<rect x="24" y="208" width="165" height="48" rx="13" fill="#FFFFFF" stroke="#D9DFE3"/>
+<text x="106.5" y="238" font-size="15" font-weight="500" fill="#15263A" text-anchor="middle">A</text>
+<rect x="201" y="208" width="165" height="48" rx="13" fill="#15263A" stroke="#15263A"/>
+<text x="283.5" y="238" font-size="15" font-weight="700" fill="#FFFFFF" text-anchor="middle">B</text>
+<rect x="24" y="266" width="165" height="48" rx="13" fill="#FFFFFF" stroke="#D9DFE3"/>
+<text x="106.5" y="296" font-size="15" font-weight="500" fill="#15263A" text-anchor="middle">両方好き</text>
+<rect x="201" y="266" width="165" height="48" rx="13" fill="#FFFFFF" stroke="#D9DFE3"/>
+<text x="283.5" y="296" font-size="15" font-weight="500" fill="#15263A" text-anchor="middle">両方苦手</text>
+<rect x="24" y="324" width="165" height="48" rx="13" fill="#FFFFFF" stroke="#D9DFE3"/>
+<text x="106.5" y="354" font-size="15" font-weight="500" fill="#15263A" text-anchor="middle">差を感じない</text>
+<rect x="201" y="324" width="165" height="48" rx="13" fill="#FFFFFF" stroke="#D9DFE3"/>
+<text x="283.5" y="354" font-size="15" font-weight="500" fill="#15263A" text-anchor="middle">場面による</text>
+<rect x="24" y="382" width="342" height="48" rx="13" fill="#FFFFFF" stroke="#D9DFE3"/>
+<text x="195" y="412" font-size="15" font-weight="500" fill="#15263A" text-anchor="middle">今は決めない</text>
+<text x="24" y="475" font-size="16" font-weight="700" fill="#15263A" text-anchor="start">操作しづらい点はありましたか？</text>
+<rect x="24" y="495" width="106" height="48" rx="13" fill="#FFFFFF" stroke="#D9DFE3"/>
+<text x="77" y="525" font-size="15" font-weight="500" fill="#15263A" text-anchor="middle">あった</text>
+<rect x="142" y="495" width="106" height="48" rx="13" fill="#15263A" stroke="#15263A"/>
+<text x="195" y="525" font-size="15" font-weight="700" fill="#FFFFFF" text-anchor="middle">なかった</text>
+<rect x="260" y="495" width="106" height="48" rx="13" fill="#FFFFFF" stroke="#D9DFE3"/>
+<text x="313" y="525" font-size="15" font-weight="500" fill="#15263A" text-anchor="middle">不明</text>
+<rect x="24" y="562" width="342" height="55" rx="13" fill="#FFFFFF" stroke="#D9DFE3"/>
+<text x="39" y="595" font-size="14" font-weight="400" fill="#526477" text-anchor="start">気づいたことをメモ（任意）</text>
+<rect x="24" y="654" width="342" height="52" rx="16" fill="#15263A" stroke="none"/>
+<text x="195" y="686" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="middle">次へ進む</text>
+<text x="195" y="745" font-size="15" font-weight="700" fill="#526477" text-anchor="middle">もう一度試す</text>
+</svg>

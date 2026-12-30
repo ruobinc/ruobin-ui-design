@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="390" height="780" viewBox="0 0 390 780" lang="ja" font-family="Inter, Arial, Hiragino Sans, Noto Sans CJK JP, sans-serif">
+<title>比較画面の設計案</title>
+<rect x="0.5" y="0.5" width="389" height="779" rx="27" fill="#F7F8F6" stroke="#D9DFE3"/>
+<circle cx="33" cy="40" r="9" fill="#214BC5"/>
+<path d="M47 31h8a9 9 0 0 1 0 18h-8z" fill="#15263A"/>
+<text x="73" y="46" font-size="19" font-weight="700" fill="#15263A" text-anchor="start">Taste Lab</text>
+<text x="366" y="45" font-size="14" font-weight="700" fill="#526477" text-anchor="end">中断</text>
+<path d="M24 70H366" stroke="#D9DFE3"/>
+<text x="24" y="106" font-size="14" font-weight="700" fill="#126047" text-anchor="start">1 / 2　単発</text>
+<rect x="288" y="97" width="36" height="5" rx="2.5" fill="#126047" stroke="none"/>
+<rect x="330" y="97" width="36" height="5" rx="2.5" fill="#D9E3DD" stroke="none"/>
+<text x="24" y="151" font-size="25" font-weight="700" fill="#15263A" text-anchor="start">1回ずつ押してみよう</text>
+<text x="24" y="183" font-size="15" font-weight="400" fill="#526477" text-anchor="start">AとBを切り替え、押し心地を比べます。</text>
+<rect x="24" y="216" width="342" height="307" rx="22" fill="#FFFFFF" stroke="#D9DFE3"/>
+<rect x="138" y="240" width="114" height="29" rx="14.5" fill="#F0F3F6" stroke="none"/>
+<text x="195" y="260" font-size="13" font-weight="500" fill="#526477" text-anchor="middle">A を表示中</text>
+<rect x="62" y="351" width="266" height="56" rx="16" fill="#214BC5" stroke="none"/>
+<text x="195" y="386" font-size="17" font-weight="700" fill="#FFFFFF" text-anchor="middle">保存する</text>
+<text x="195" y="490" font-size="13" font-weight="400" fill="#526477" text-anchor="middle">実際の保存は行いません</text>
+<rect x="24" y="547" width="342" height="56" rx="16" fill="#E9EDEB" stroke="none"/>
+<rect x="28" y="551" width="167" height="48" rx="13" fill="#FFFFFF" stroke="#CBD4D7"/>
+<text x="111" y="581" font-size="14" font-weight="700" fill="#15263A" text-anchor="middle">A　試した</text>
+<text x="280" y="581" font-size="14" font-weight="500" fill="#526477" text-anchor="middle">B　試した</text>
+<text x="195" y="641" font-size="14" font-weight="400" fill="#526477" text-anchor="middle">何度でも試せます</text>
+<rect x="24" y="675" width="342" height="52" rx="16" fill="#15263A" stroke="none"/>
+<text x="195" y="707" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="middle">回答へ</text>
+<text x="195" y="757" font-size="13" font-weight="700" fill="#15263A" text-anchor="middle">
+</text>
+</svg>
