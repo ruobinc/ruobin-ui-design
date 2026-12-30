@@ -2,7 +2,7 @@
 
 iPhoneで実際に動くUIを比べ、自分がどんな場面で何を好むのかを見つけるプロジェクトです。判断の根拠をPersonal Design Systemに残し、CodexやClaude Codeで再利用できるUI Design Agent Skillに育てます。
 
-**現在地はフェーズ0完了、調査待ちです。** アプリ、実行可能なSkill、プレビューはまだありません。次は[調査ガイド](research/README.md)に沿ってGemini Deep Researchのレポート5件を格納します。
+**フェーズ1の調査整理が完了し、次は設計レビューです。** [調査5件の要点と初回の比較案](research/README.md)をまとめました。技術選定と本人の好みは未確定です。アプリ、実行可能なSkill、プレビューはまだありません。
 
 ## 目的別の入口
 
