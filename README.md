@@ -4,6 +4,12 @@ iPhoneで実際に動くUIを比べ、自分がどんな場面で何を好むの
 
 **営業レポートの6案を比較できます。** 売上、注文数、客単価、日別推移、商品別構成を同じ条件で確認できます。過去の課題と履歴は画面下部から開けます。[アプリのソース](apps/design-taste-lab/) ・ [操作手順](docs/taste-lab.md)
 
+## 現在地
+
+[ruobin-ui-design v0.10.1](skills/ruobin-ui-design/SKILL.md) を収録しました。[Vélo](apps/velo/index.html) は架空のシェアサイクルの利用状況を4画面で比較するデザイン検証用の作例です。ローカルで `python3 -m http.server 8000 --bind 127.0.0.1 --directory apps/velo` を実行し、ブラウザで http://127.0.0.1:8000 を開きます。
+
+導入時は `skills/ruobin-ui-design` をフォルダごと対象環境のスキル置き場にコピーします。既存版がある場合は先に差分を確認してください。リポジトリ直下で `python3 skills/ruobin-ui-design/scripts/taste.py --check` を実行すると設定と参照を検査できます。個人用の参考画像は配布していません。
+
 ## 目的別の入口
 
 - [調査5件の要点](research/README.md)と初回の比較候補を読む

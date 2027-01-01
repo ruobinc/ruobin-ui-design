@@ -1,0 +1,20 @@
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" width="760" height="320" viewBox="0 0 760 320" role="img">
+<title>テーブルを90度回して通路を80cmから108cmに広げる例</title>
+<defs>
+<g id="room">
+<rect width="372" height="320" fill="#F5F3EC"/>
+<path fill="none" stroke="#26312E" stroke-width="6" d="M28 252V32H344V252H28"/>
+<rect x="44" y="50" width="30" height="181" rx="6" fill="#D4D0C6"/>
+<path d="M50 110H70M50 170H70" stroke="#F5F3EC" stroke-width="3"/>
+
+</g>
+<g id="table"><rect x="-117" y="-77" width="234" height="154" rx="14" fill="#276453"/>
+<circle r="24" fill="#FFF"/><path d="M-10 6A12 12 0 1 1 10 6M3 5L11 8L13 -1" fill="none" stroke="#276453" stroke-width="3"/></g>
+</defs>
+<g font-family="Noto Sans CJK JP,sans-serif" fill="#26312E" font-size="16">
+<use xlink:href="#room"/><use xlink:href="#table" transform="translate(181 142) scale(.68)"/>
+<path stroke="#26312E" d="M261 142H341M261 136V148M341 136V148"/>
+<text x="270" y="128">80 cm</text><text x="30" y="291">通路幅を確認</text><text x="232" y="291">90° 回転</text>
+<g transform="translate(388)"><use xlink:href="#room"/><use xlink:href="#table" transform="translate(181 142) rotate(90) scale(.68)"/>
+<path stroke="#26312E" d="M233 142H341M233 136V148M341 136V148"/>
+<text x="251" y="128">108 cm</text><text x="30" y="291">配置を確認</text><text x="232" y="291">元に戻す</text></g></g></svg>

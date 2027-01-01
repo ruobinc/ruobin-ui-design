@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 320" width="760" height="320" role="img"><title>例示　メモの時刻が予定案の編集対象になる</title><g font-family="Noto Sans CJK JP,sans-serif">
+<rect x="0" y="0" width="376" height="320" rx="0" fill="#DFFA57"/>
+<text x="24" y="36" font-size="14" fill="#192135" font-weight="400">01    /    メモ</text>
+<text x="24" y="109" font-size="42" fill="#141820" font-weight="700">金曜  15時</text>
+<rect x="24" y="123" width="215" height="4" rx="0" fill="#141820"/>
+<text x="24" y="173" font-size="28" fill="#141820" font-weight="700">に試作を確認する</text>
+<rect x="24" y="248" width="165" height="48" rx="24" fill="#141820"/>
+<text x="49" y="279" font-size="17" fill="white" font-weight="400">予定案に変換</text>
+<rect x="384" y="0" width="376" height="320" rx="0" fill="#DFFA57"/>
+<text x="408" y="36" font-size="14" fill="#192135" font-weight="400">02    /    予定案</text>
+<text x="408" y="109" font-size="42" fill="#141820" font-weight="700">金曜  15時</text>
+<rect x="408" y="123" width="215" height="4" rx="0" fill="#141820"/>
+<text x="408" y="173" font-size="28" fill="#141820" font-weight="700">試作を確認</text>
+<text x="408" y="215" font-size="14" fill="#192135" font-weight="400">日時を編集</text>
+<rect x="408" y="248" width="165" height="48" rx="24" fill="#141820"/>
+<text x="433" y="279" font-size="17" fill="white" font-weight="400">メモに戻る</text></g></svg>

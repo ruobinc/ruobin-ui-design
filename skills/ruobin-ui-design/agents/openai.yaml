@@ -1,0 +1,14 @@
+interface:
+  display_name: Ruobin UI Design
+  short_description: Design Japanese dashboards, AI chats, apps and product demos
+  default_prompt: Use $ruobin-ui-design to design and test an interactive Japanese
+    UI for the requested workflow.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
