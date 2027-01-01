@@ -27,3 +27,11 @@ For channels use stable hue per channel and position or line style plus direct l
 Example with fictional data: 20/100 → 15/50 means 20% → 30%, +10ポイント, while 件数 drops by 5. Show both when judging improvement. The combined rate is 35/150, about 23.3%. After a filter removes the denominator display 算出不可 and clear stale annotations.
 
 Test a reordered subset, a missing day and zero with the legend hidden. Check the same fact in accessible text, on a phone and in reduced motion. Recompute annotations, scale labels and scope together. A selected value and the highest value need independent cues.
+
+## Cross-view exploration
+
+For multiple pages choose one investigation that crosses a boundary. Start with the exception, select a subset, inspect its contributors, then return to the same mark and scroll position. Make the first selection change a second view or offer a labeled route directly to scoped evidence. A generic tab change alone does not qualify.
+
+Keep period, population, selected key and units explicit. Derive linked marks and detail from one shared slice. For a preview use a labeled fixture. Preserve context visually with a quiet full distribution behind the subset when scales agree. Keep a visible reset. On phones place the changed value next to the control before the deeper view. If a filter no longer applies, explain the scope change. Clear impossible selections and stale highlights together.
+
+Check two distinct selections in rapid succession, a no-match case, Back and reset. Verify that the final selection, annotation and any export agree on scope. With motion disabled keep endpoints and direction legible. Do not imply measured speed or traffic through decorative animation.

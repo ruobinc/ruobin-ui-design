@@ -5,7 +5,7 @@ Use for original sites and substantial redesigns. Respect product conventions. W
 ## Find a reason for the form
 
 - What does the viewer need to trust, discover or change? Choose a tone from the audience, stakes and physical setting. For a technical audience start from credibility and the pleasure of seeing a mechanism at work. Friendly mascots need a reason in the brief. Avoid making an invented brand or a repeated novelty glyph carry the design.
-- Before reading examples draw two different silhouettes. In one, let the underlying mechanism occupy the main surface. In the other, start from a consequence and let the user trace its causes. Change the focal object, reading order and first gesture. Compare in grayscale at phone width. Discard a direction that collapses into interchangeable tiles under a centered headline.
+- Before reading examples draw two different silhouettes. In studio these count as the first two candidates, not extra work. In one, let the underlying mechanism occupy the main surface. In the other, start from a consequence and let the user trace its causes. Change the focal object, reading order and first gesture. Compare in grayscale at phone width. Discard a direction that collapses into interchangeable tiles under a centered headline.
 - Prefer the direction that communicates more of the subject with the navigation, brand and headline covered. An existing reference can sharpen a specific relationship later. If two outputs share the same logo idea, hero framing, object type and action placement, rebuild the weaker one around a different underlying relationship. Never randomize a color to manufacture variety.
 
 ## Craft the object

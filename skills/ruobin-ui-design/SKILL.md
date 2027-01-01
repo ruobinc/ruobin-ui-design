@@ -5,7 +5,7 @@ description: Apply Ruobin’s UI preferences when designing, implementing or rev
 
 # Ruobin UI Design
 
-Revision 0.10.1
+Revision 0.11.0
 
 ## Requirements and priority
 
@@ -28,7 +28,7 @@ Choose the dominant activity and read only its indicated guide or section. For *
 - **chat**: use [conversation checks](references/scenarios.md#ai-conversation). Keep sources, drafts and reading position accessible.
 - **demo** (landing page, LP): make the promised change operable. After sketching, check [product demonstrations](references/visual.md#product-demonstrations).
 
-For a new visual direction use [art direction](references/art.md) before reading any visual examples. Establish a distinctive composition from the subject. Profile moves are optional experiments. Choose your own color, typography and form in context. For multiple designs apply [family comparison](references/art.md#avoid-convergence-across-runs) across the set. For additional paths consult [composition choices](references/directions.md). For missing implementation values consult [starting values](references/visual.md#starting-values-for-new-work) only after choosing a direction. Keep private materials out of deliverables.
+For original sites, new multi-view dashboards and major visual redesigns, run [studio](references/studio.md) before implementation and its critique after rendering. Keep one deliverable unless asked for alternatives. Skip studio for scoped repairs, reviews, faithful implementation of an approved design or a quick draft. Explicit research requests still apply. For lighter new directions use [art direction](references/art.md) directly. Establish a distinctive composition from the subject. Profile moves are optional experiments. Choose your own color, typography and form in context. For multiple designs apply [family comparison](references/art.md#avoid-convergence-across-runs) across the set. For additional paths consult [composition choices](references/directions.md). For missing implementation values consult [starting values](references/visual.md#starting-values-for-new-work) only after choosing a direction. Keep private materials out of deliverables.
 
 For new sites and substantial redesigns read [motion](references/motion.md) before coding. Make the experience visibly alive by default. Choreograph one focal event on first view and a clear response through the primary action into its result. Implement it for touch and keyboard too. Hover effects alone are insufficient. Respect reduced motion and static briefs. Preserve scope on small repairs.
 

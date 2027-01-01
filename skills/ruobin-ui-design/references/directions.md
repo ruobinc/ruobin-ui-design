@@ -1,6 +1,6 @@
 # Choosing a composition
 
-For broad exploration sketch two paths privately. Start with a real object, an obstacle and what would prove success. Describe each as first visible relationship → first action → what remains during correction → where the result lands. Use the same data and capabilities. Pick by the costliest mistake first, then the shortest route to evidence, then the strongest recognizable relationship. Use existing conventions for familiar controls.
+For broad exploration reuse the initial two sketches from art direction. Start with a real object, an obstacle and what would prove success. Describe each as first visible relationship → first action → what remains during correction → where the result lands. Use the same data and capabilities. Pick by the costliest mistake first, then the shortest route to evidence, then the strongest recognizable relationship. Use existing conventions for familiar controls.
 
 ## Starting points
 
