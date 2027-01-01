@@ -5,7 +5,7 @@ description: Apply Ruobin’s UI preferences when designing, implementing or rev
 
 # Ruobin UI Design
 
-Revision 0.11.0
+Revision 0.12.0
 
 ## Requirements and priority
 
@@ -17,7 +17,7 @@ Protect accessibility, data accuracy and completion of the core task. Within tho
 
 ## Route by task
 
-For a small repair preserve the direction and inspect only affected states and widths. Stop there unless the change affects other behavior. For review-only work prioritize observed issues. For new work inspect the stack and reuse existing tokens and controls. Deliver one coherent solution unless alternatives are requested.
+For a small repair preserve the direction and inspect only affected states and widths. Stop there unless the change affects other behavior. For review-only work prioritize observed issues. For new work inspect the stack and reuse existing tokens and controls. Deliver one coherent solution unless alternatives are requested. For blind comparisons, independent critique or interpreting design votes use [comparison](references/comparison.md).
 
 Read the relevant rows of [preferences](references/profile.json) using all plus the active scope. Use all alone for unfamiliar domains. Apply mixed scopes locally. After requirements, brief and conventions, prioritize explicit feedback, then selections, review advice and hypotheses. Never infer taste from ties or non-selection.
 

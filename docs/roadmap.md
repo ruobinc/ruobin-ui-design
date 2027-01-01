@@ -2,7 +2,7 @@
 
 ## 引き継ぎ
 
-[適用用スキル v0.10.1](../skills/ruobin-ui-design/SKILL.md) と [Vélo](../apps/velo/index.html) を保存。v0.11.0で調査と描画比較を追加。次は[同一課題](../evals/velo.md)で効果を検証する。両環境での反復生成は未検証。
+[適用用スキル v0.10.1](../skills/ruobin-ui-design/SKILL.md) と [Vélo](../apps/velo/index.html) を保存。v0.11.0で調査と描画比較を追加。v0.12.0で比較回答の処理を追加。[同一課題](../evals/velo.md)での独立試行と、別題材で動きだけを変える比較が次の課題。両環境での反復生成は未検証。
 
 ## 比較アプリ
 

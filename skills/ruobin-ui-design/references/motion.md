@@ -6,7 +6,7 @@ Default to a perceptible opening gesture that previews what the user can change.
 
 | Activity | First view, once | Interaction and result |
 | --- | --- | --- |
-| Analytics | Draw a short underline under a supported turning-point label while the complete plot is visible. | Tap another mark. Move its locator, update the labeled detail immediately and keep all plotted heights accurate. |
+| Analytics | Keep the plot readable. Trace a selected route once or settle a comparison band between two labeled observations. | Tap another mark. Move its locator, update the labeled detail immediately and keep all plotted heights accurate. |
 | Chat | Let a highlighted source edge extend beside the first answer. In an empty thread let the composer settle into position. | On send place the actual question in the thread. On citation selection carry the same edge into the passage. Keep a reader's scroll position. |
 | Work | Let the active row content settle 12px into its reserved position as its group background expands. Keep targets stationary. | Expand the insertion point into an editor. On save settle the real row into its sorted position. Use a local cue if it moves offscreen. |
 | Approval | Let the two amount blocks converge 8px each onto their shared baseline once. Reserve space, keep numbers readable and finish immediately on input. | Open the reason field below the figures. Only after confirmation replace the pending state with the recorded status. |
