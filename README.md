@@ -6,6 +6,8 @@ iPhoneで実際に動くUIを比べ、自分がどんな場面で何を好むの
 
 ## 現在地
 
+[UIデザイン参考サイト集](research/design-resources.md) に、ガラス表現・モーション・操作部品の参照先と再利用条件をまとめています。
+
 [ruobin-ui-design v0.10.1](skills/ruobin-ui-design/SKILL.md) を収録しました。[Vélo](apps/velo/index.html) は架空のシェアサイクルの利用状況を4画面で比較するデザイン検証用の作例です。ローカルで `python3 -m http.server 8000 --bind 127.0.0.1 --directory apps/velo` を実行し、ブラウザで http://127.0.0.1:8000 を開きます。
 
 導入時は `skills/ruobin-ui-design` をフォルダごと対象環境のスキル置き場にコピーします。既存版がある場合は先に差分を確認してください。リポジトリ直下で `python3 skills/ruobin-ui-design/scripts/taste.py --check` を実行すると設定と参照を検査できます。個人用の参考画像は配布していません。
